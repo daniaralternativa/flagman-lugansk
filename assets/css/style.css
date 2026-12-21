@@ -10,7 +10,9 @@ body{margin:0;background:#FBF9F4}html{scroll-behavior:smooth}
 .burger{display:none}
 .hs{position:relative;height:560px}.hs>div{position:absolute;border:6px solid #FBF9F4;background:#EFECE5;overflow:hidden}
 @media(max-width:1000px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.s7,.s5,.s4{grid-column:auto}.ph{height:auto!important;aspect-ratio:var(--ar)}}
-@media(max-width:820px){.nv,.hb{display:none!important}.burger{display:flex!important}.hero-h{font-size:44px!important}.wr{flex-wrap:wrap}.wr>button{flex:1 1 calc(50% - 7px)!important}.lg svg{height:34px!important}}
+@media(max-width:1180px){.nv,.hb{display:none!important}.burger{display:flex!important}}
+@media(max-width:820px){.hero-h{font-size:44px!important}.wr{flex-wrap:wrap}.wr>button{flex:1 1 calc(50% - 7px)!important}.lg svg{height:44px!important}.hp .hpi{display:none}.hpl a{font-size:13px!important}}
+@media(max-width:380px){.lg svg{height:36px!important}.hpl a{font-size:12px!important}}
 @media(max-width:620px){.sg{grid-template-columns:minmax(0,1fr)}.wr>button{flex:1 1 100%!important}.ct{padding:20px!important;gap:14px!important}.hs{height:440px}}
 @media(prefers-reduced-motion:reduce){.rib{animation:none}.card,.wk img,.btn,.ct{transition:none}html{scroll-behavior:auto}}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(15,15,15,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:72px 64px 24px;box-sizing:border-box}
@@ -21,3 +23,6 @@ body{margin:0;background:#FBF9F4}html{scroll-behavior:smooth}
 .lb-x{top:16px;right:16px}.lb-p{left:12px;top:50%;margin-top:-24px}.lb-n{right:12px;top:50%;margin-top:-24px}
 body.lb-open{overflow:hidden}[hidden]{display:none!important}
 @media(max-width:620px){.lb{padding:72px 12px 24px}.lb-p,.lb-n{top:auto;bottom:16px;margin:0}}
+
+.hp{display:flex;align-items:center;gap:10px}.hpl{display:flex;flex-direction:column;gap:2px}
+.hpl a{font:700 15px/1.25 Manrope,Arial,sans-serif;color:#171717;text-decoration:none;white-space:nowrap;transition:color .25s}.hpl a:hover{color:#7925E8}

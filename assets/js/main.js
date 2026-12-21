@@ -35,7 +35,7 @@ var burger=$("#burger"),mnav=$("#mnav");
 function menu(o){mnav.hidden=!o;burger.setAttribute("aria-expanded",o?"true":"false")}
 burger.addEventListener("click",function(){menu(mnav.hidden)});
 [].forEach.call(mnav.querySelectorAll("a"),function(a){a.addEventListener("click",function(){menu(false)})});
-window.addEventListener("resize",function(){if(window.innerWidth>820) menu(false)});
+window.addEventListener("resize",function(){if(window.innerWidth>1180) menu(false)});
 document.addEventListener("keydown",function(e){
   var k=e.key;
   if(!lb.hidden){
